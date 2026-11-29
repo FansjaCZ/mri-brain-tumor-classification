@@ -1,6 +1,7 @@
 # MRI brain tumor classification
 ## Introduction
-The model can identify four types of brain tumor (glioma tumor, meningioma tumor, pituitary tumor and no tumor) from 2D MRI grayscale images. This project contains saved model parameters and trainings which can be loaded and used.
+This CNN model is part of my PWS.
+The model can identify four types of brain tumor (glioma tumor, meningioma tumor, pituitary tumor and no tumor) from 2D MRI grayscale images. The model performed at around 94.8% accuracy and 0.39 loss at peak performance.
 The whole project is written in Python and based on PyTorch.
 
 ## Setup
@@ -45,9 +46,10 @@ python3 .\scripts\plot_training.py .\data\saves\<your_training_name>.tar
 
 ## Specs
 The model was trained with the following specs:
-- GPU: NVIDIA GeForce RTX 3050 8GB
+- GPU: NVIDIA GeForce RTX 3050 8 GB
 - CPU: AMD Ryzen 5 5600x 6-Core Processor
+- RAM: 16 GB DDR4 (2x 8 GB)
 
 It is reccomended to have similar or better specs to train the model.
 
-*In the past the CNN was inspired from [Rasheed, Z. et al.](https://www.mdpi.com/2076-3425/13/9/1320), but the model is now very different*
+*In the past the CNN was inspired from [Rasheed, Z. et al.](https://www.mdpi.com/2076-3425/13/9/1320) and [Albalawi, Z. et al.](https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2024.1418546/full), but the model is now different with its own features*
